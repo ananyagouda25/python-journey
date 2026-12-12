@@ -46,7 +46,8 @@ This repository contains the first pattern programs I wrote while learning Pytho
 20. add strings (#LeetCode -415)
 21. binary search (#LeetCode -704)
 22. remove element (#LeetCode -27)
-23. 
+23. plus one (#LeetCode -66)
+24. 
 
  
   *MEDIUM*
